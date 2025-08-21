@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ang Sampung Utos ni Moises</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5dc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #8b4513, #d2691e);
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .commandments-grid {
+            display: grid;
+            gap: 20px;
+        }
+
+        .commandment-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .commandment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+
+        .commandment-number {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #8b4513;
+            margin-right: 15px;
+        }
+
+        .commandment-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .commandment-text {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .summary {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+            background: #f9f9f9;
+            border-top: 1px solid #eee;
+            padding-top: 0;
+        }
+
+        .summary.expanded {
+            max-height: 300px;
+            padding-top: 15px;
+        }
+
+        .play-button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+
+        .play-button:hover {
+            background: #45a049;
+        }
+
+        .playing-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background: #ff5722;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+            margin-left: 10px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .commandment-card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ang Sampung Utos ni Moises</h1>
+            <p class="subtitle">Mula sa Aklat ng Exodo 20:1-17</p>
+        </header>
+
+        <main class="commandments-grid">
+            <!-- Utos 1 -->
+            <div class="commandment-card" data-commandment="1">
+                <div class="commandment-number">1.</div>
+                <div class="commandment-title">Huwag kang magkakaroon ng ibang Diyos maliban sa akin.</div>
+                <div class="commandment-text">Hindi mo dapat sasambahin ang ibang diyos; sapagkat ako ang Panginoon mong Dios, mapoot at mapanganib, na nagbabawal sa iyo ng pagkasira ng mga kasamaan hanggang sa ikatlong at ikapat na lahi ng mga sumalungat sa akin;</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang unang utos ay tungkol sa monoteismo - ang paniniwala lamang sa isang tunay na Diyos. Itinuturo nito na hindi dapat tayo magsisimba o magtitiwala sa ibang mga diyos o bagay-bagay.</p>
+                </div>
+            </div>
+
+            <!-- Utos 2 -->
+            <div class="commandment-card" data-commandment="2">
+                <div class="commandment-number">2.</div>
+                <div class="commandment-title">Huwag kang gagawa ng imahen o kaya'y kahit ano pa man na hugis ng alin mang bagay na nasa himpapawid o nasa lupa o nasa tubig sa ilalim ng lupa.</div>
+                <div class="commandment-text">Huwag kang gagawa ng imahen o kaya'y kahit ano pa man na hugis ng alin mang bagay na nasa himpapawid o nasa lupa o nasa tubig sa ilalim ng lupa;</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang pangalawang utos ay tumutukoy sa pagpipigil sa pagnanais na gumawa ng mga imahe o representasyon ng Diyos. Ito ay upang maiwasan ang idolatriya at maging matapat sa tunay na kalikasan ng Diyos.</p>
+                </div>
+            </div>
+
+            <!-- Utos 3 -->
+            <div class="commandment-card" data-commandment="3">
+                <div class="commandment-number">3.</div>
+                <div class="commandment-title">Huwag mong ipagpalagay ang pangalan ng Panginoon mong Dios sa walang kabuluhan.</div>
+                <div class="commandment-text">Huwag mong ipagpalagay ang pangalan ng Panginoon mong Dios sa walang kabuluhan;</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang ikatlong utos ay nagtuturo sa amin na huwag nating gamitin ang pangalan ng Diyos nang walang paggalang o sa isang ligligan o walang kabuluhan. Dapat itong gamitin nang may takot sa Diyos at paggalang.</p>
+                </div>
+            </div>
+
+            <!-- Utos 4 -->
+            <div class="commandment-card" data-commandment="4">
+                <div class="commandment-number">4.</div>
+                <div class="commandment-title">Alaalahanin mo na pumupunta ka sa araw ng Sabbath upang maipagdiwang mo ito.</div>
+                <div class="commandment-text">Alaalahanin mo na pumupunta ka sa araw ng Sabbath upang maipagdiwang mo ito, upang magpasalamat ka sa aking pangalan: tuwing anim na araw ay gumagawa ka, ngunit sa ikapitong araw ay sabihan mo ang iyong anak na lalaki't babae, ang iyong lingkod na lalake't babae, at ang iyong hayop, at ang iyong dayuhang taga dako ng iyong pintuan, na huwag silang gumawa;</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang ikaapat na utos ay nagtuturo sa amin na huwag magtrabaho sa Sabbath (Sabado), na kung saan ay araw ng istado at pagpapahinga. Dapat itong gamitin upang masama ang ating sarili sa Diyos at sa iba.</p>
+                </div>
+            </div>
+
+            <!-- Utos 5 -->
+            <div class="commandment-card" data-commandment="5">
+                <div class="commandment-number">5.</div>
+                <div class="commandment-title">Igalang mo ang iyong ama at iyong ina.</div>
+                <div class="commandment-text">Igalang mo ang iyong ama at iyong ina, upang maging mahaba ang iyong buhay sa lupain na ibinigay ko sa iyo.</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang ikalimang utos ay nagtuturo sa amin na igalang natin ang aming mga magulang. Ito ay nagbibigay-daan sa mas matagal na buhay at pag-unlad ng komunidad.</p>
+                </div>
+            </div>
+
+            <!-- Utos 6 -->
+            <div class="commandment-card" data-commandment="6">
+                <div class="commandment-number">6.</div>
+                <div class="commandment-title">Huwag kang papatay.</div>
+                <div class="commandment-text">Huwag kang papatay.</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang ikaanim na utos ay nagtuturo sa amin na huwag patayin ang iba. Ito ay naglalayong protektahan ang buhay bilang banal na regalo mula sa Diyos.</p>
+                </div>
+            </div>
+
+            <!-- Utos 7 -->
+            <div class="commandment-card" data-commandment="7">
+                <div class="commandment-number">7.</div>
+                <div class="commandment-title">Huwag kang mangagkakasal sa ibang tao habang siyam na buhay pa ang iyong asawa.</div>
+                <div class="commandment-text">Huwag kang mangagkakasal sa ibang tao habang siyam na buhay pa ang iyong asawa.</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang ikapitong utos ay nagtuturo sa amin na huwag mangagkakasal sa iba habang nabubuhay pa ang asawa. Ito ay naglalayong protektahan ang institusyon ng kasal at pamilya.</p>
+                </div>
+            </div>
+
+            <!-- Utos 8 -->
+            <div class="commandment-card" data-commandment="8">
+                <div class="commandment-number">8.</div>
+                <div class="commandment-title">Huwag kang magnanakaw.</div>
+                <div class="commandment-text">Huwag kang magnanakaw.</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang ikawalong utos ay nagtuturo sa amin na huwag magnakaw. Ito ay naglalayong protektahan ang ari ng iba at itinataguyod ang katotohanan at katuwiran.</p>
+                </div>
+            </div>
+
+            <!-- Utos 9 -->
+            <div class="commandment-card" data-commandment="9">
+                <div class="commandment-number">9.</div>
+                <div class="commandment-title">Huwag kang magsisinungaling sa iyong kapuwa-tao.</div>
+                <div class="commandment-text">Huwag kang magsisinungaling sa iyong kapuwa-tao.</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang ikasiyam na utos ay nagtuturo sa amin na huwag magsinungaling. Ito ay naglalayong itaguyod ang katotohanan at tiwala sa lipunan.</p>
+                </div>
+            </div>
+
+            <!-- Utos 10 -->
+            <div class="commandment-card" data-commandment="10">
+                <div class="commandment-number">10.</div>
+                <div class="commandment-title">Huwag kang mangagkakagusto sa bahay ng iyong kapuwa-tao, sa kaniyang asawa, sa kaniyang lingkod na lalake, sa kaniyang lingkod na babae, sa kaniyang toro, sa kaniyang asno, sa anuman sa kaniyang mga bagay.</div>
+                <div class="commandment-text">Huwag kang mangagkakagusto sa bahay ng iyong kapuwa-tao, sa kaniyang asawa, sa kaniyang lingkod na lalake, sa kaniyang lingkod na babae, sa kaniyang toro, sa kaniyang asno, sa anuman sa kaniyang mga bagay.</div>
+                <button class="play-button">I-play ang Boses AI</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang ikasampung utos ay nagtuturo sa amin na huwag mangagkagusto sa ari ng iba. Ito ay naglalayong itaguyod ang kasiyahan sa ating sariling ari at paggalang sa ari ng iba.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Sampung Utos ni Moises | Ginawa gamit ang HTML, CSS, at JavaScript</p>
+        </footer>
+    </div>
+
+    <script>
+        // Function to speak the commandment using Web Speech API
+        function speakCommandment(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set voice properties for better quality
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Try to set a female voice if available
+                const voices = speechSynthesis.getVoices();
+                const femaleVoice = voices.find(voice => 
+                    voice.name.includes('Filipino') || 
+                    voice.name.includes('female') ||
+                    voice.lang === 'fil-PH'
+                );
+                
+                if (femaleVoice) {
+                    utterance.voice = femaleVoice;
+                }
+                
+                speechSynthesis.speak(utterance);
+                
+                return true;
+            } else {
+                alert('Sorry, your browser does not support text-to-speech.');
+                return false;
+            }
+        }
+
+        // Add event listeners to commandment cards
+        document.querySelectorAll('.commandment-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                // Don't trigger if clicking the play button
+                if (e.target.classList.contains('play-button')) {
+                    return;
+                }
+                
+                const summary = this.querySelector('.summary');
+                const isExpanded = summary.classList.contains('expanded');
+                
+                // Close other summaries first
+                document.querySelectorAll('.summary.expanded').forEach(expandedSummary => {
+                    expandedSummary.classList.remove('expanded');
+                });
+                
+                // Toggle current summary
+                if (!isExpanded) {
+                    summary.classList.add('expanded');
+                }
+            });
+            
+            // Play button functionality
+            const playButton = card.querySelector('.play-button');
+            playButton.addEventListener('click', function() {
+                const commandmentText = card.querySelector('.commandment-text').textContent;
+                const isPlaying = speakCommandment(commandmentText);
+                
+                if (isPlaying) {
+                    // Visual feedback
+                    this.innerHTML = 'Naa-play... <span class="playing-indicator"></span>';
+                    
+                    // Reset button after speech ends
+                    setTimeout(() => {
+                        this.textContent = 'I-play ang Boses AI';
+                    }, 5000);
+                }
+            });
+        });
+
+        // Initialize voices
+        window.speechSynthesis.onvoiceschanged = function() {
+            // Voices are loaded now
+        };
+    </script>
+</body>
+</html>
